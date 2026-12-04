@@ -3,5 +3,12 @@
   "versionName": "1.1.9",
   "versionCode": 20,
   "targetUrl": "https://play.google.com/store/apps/details?id=com.bounc.music",
-  "mandatory": false
+  "mandatory": false,
+  "downloadLimits": {
+    "enabled": true,
+    "freeDailyLimit": 5,
+    "playlistBatchLimit": 15,
+    "allowRewardedAdUnlock": true,
+    "rewardedAdBonusDownloads": 5
+  }
 }
