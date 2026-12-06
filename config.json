@@ -7,7 +7,6 @@
   "downloadLimits": {
     "enabled": true,
     "freeDailyLimit": 2,
-    "playlistBatchLimit": 2,
     "allowRewardedAdUnlock": true,
     "rewardedAdBonusDownloads": 5
   }
