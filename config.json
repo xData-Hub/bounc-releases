@@ -1,9 +1,9 @@
 {
   "active": true,
-  "versionName": "1.2.1",
-  "versionCode": 22,
+  "versionName": "1.2.3",
+  "versionCode": 24,
   "targetUrl": "https://play.google.com/store/apps/details?id=com.bounc.music",
-  "mandatory": false,
+  "mandatory": true,
   "downloadLimits": {
     "enabled": true,
     "freeDailyLimit": 5,
