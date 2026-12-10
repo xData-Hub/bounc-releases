@@ -6,7 +6,7 @@
   "mandatory": true,
   "downloadLimits": {
     "enabled": true,
-    "freeDailyLimit": 10,
+    "freeDailyLimit": 5,
     "allowRewardedAdUnlock": true,
     "rewardedAdBonusDownloads": 5
   }
